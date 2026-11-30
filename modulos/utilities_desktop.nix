@@ -38,5 +38,9 @@
 
 	console.keyMap = "es";
 
+	environment.systemPackages = with pkgs; [
+		pear-desktop
+  	];
 	#services.easyeffects.enable=true;
+
 }
