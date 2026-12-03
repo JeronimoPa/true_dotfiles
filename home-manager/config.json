@@ -1,0 +1,70 @@
+{
+	"window-size": {
+		"width": 936,
+		"height": 1138
+	},
+	"window-maximized": false,
+	"window-position": {
+		"x": -1,
+		"y": -1
+	},
+	"url": "https://music.youtube.com/watch?v=Tko0dQ_yX6s&list=RDAMVMTko0dQ_yX6s&index=0",
+	"options": {
+		"tray": true,
+		"appVisible": false,
+		"autoUpdates": false,
+		"alwaysOnTop": false,
+		"hideMenu": true,
+		"hideMenuWarned": true,
+		"startAtLogin": false,
+		"disableHardwareAcceleration": false,
+		"removeUpgradeButton": false,
+		"restartOnConfigChanges": true,
+		"trayClickPlayPause": false,
+		"autoResetAppCache": false,
+		"resumeOnStart": false,
+		"likeButtons": "",
+		"proxy": "",
+		"startingPage": "Default",
+		"overrideUserAgent": false,
+		"usePodcastParticipantAsArtist": false,
+		"themes": [],
+		"language": "es"
+	},
+	"plugins": {
+		"notifications": {
+			"enabled": false
+		},
+		"video-toggle": {
+			"mode": "custom",
+			"enabled": true,
+			"hideVideo": true,
+			"forceHide": false,
+			"align": "left"
+		},
+		"precise-volume": {
+			"globalShortcuts": {}
+		},
+		"discord": {
+			"listenAlong": true,
+			"enabled": true
+		},
+		"navigation": {
+			"enabled": true
+		},
+		"unobtrusive-player": {
+			"enabled": false
+		},
+		"shortcuts": {
+			"enabled": true
+		},
+		"compact-sidebar": {
+			"enabled": true
+		}
+	},
+	"__internal__": {
+		"migrations": {
+			"version": "3.11.0"
+		}
+	}
+}

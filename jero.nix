@@ -159,6 +159,7 @@
 	# Home Manager is pretty good at managing dotfiles. The primary way to manage
 	# plain files is through 'home.file'.
 	home.file = {
+		".config/YouTube Music/config.json".source = 	config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/home-manager/config.json";
 		".config/fotos".source = 						./modulos/bspwm/fotos;
 		".config/polybar/scripts".source =				./modulos/bspwm/polybar-scripts;
 		".config/rofi".source = 						./modulos/bspwm/rofi;

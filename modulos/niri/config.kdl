@@ -10,6 +10,7 @@ prefer-no-csd
 spawn-at-startup "quickshell"
 spawn-at-startup "zapzap"
 spawn-at-startup "nm-applet"
+spawn-at-startup "pear-desktop"
 gestures {
     hot-corners {
         off
@@ -41,7 +42,6 @@ input {
     // All commented-out settings here are examples, not defaults.
     touchpad {
 		// TPOFF
-        //off
         tap
         // dwt
         // dwtp
