@@ -75,19 +75,6 @@
 	services.postgresql=
 	{
 		enable = true;
-		ensureDatabases = [ "jeronimo" ];
-		ensureUsers = [
-		  {
-		    name = "jeronimo";
-		    ensureDBOwnership = true;
-			ensureClauses={
-				superuser=true;
-				createrole = true;
-				createdb = true;
-		  	};
-		  }
-		]
-		;
 	};
 
 }
