@@ -10,8 +10,9 @@ set-hz = pkgs.writers.writePython3Bin "set-hz" {} (builtins.readFile ./niri/set-
 	};
 	environment.systemPackages = with pkgs; [
 		xwayland-satellite
-			quickshell
-			libnotify
+		quickshell
+		libnotify
+		woomer
 	]++[set-hz get-hz];
 	programs.xwayland.enable = true;
 }
