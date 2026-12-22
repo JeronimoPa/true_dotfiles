@@ -17,7 +17,7 @@
 	# You should not change this value, even if you update Home Manager. If you do
 	# want to update the value, then make sure to first check the Home Manager
 	# release notes.
-	home.stateVersion = "26.05"; # Please read the comment before changing.
+	home.stateVersion = "26.11"; # Please read the comment before changing.
 	#consola y configuración
 	programs.alacritty = {
 		enable = true;
@@ -61,6 +61,7 @@
 	#};
 	#services.easyeffects.enable=true;
 	home.pointerCursor = {
+		enable= true;
 		gtk.enable = true;
 		x11.enable = true;
 		package = pkgs.bibata-cursors; # o el paquete del tema que quieras
@@ -86,8 +87,8 @@
 
 	qt = {
 		enable = true;
-		platformTheme.name = "gtk";   # las apps Qt copian el tema GTK
-			style.name = "adwaita-dark";
+		platformTheme.name = "gtk3";   # las apps Qt copian el tema GTK
+		style.name = "adwaita-dark";
 	};
 #	programs.bash =
 #		{
@@ -160,7 +161,7 @@
 	# plain files is through 'home.file'.
 	home.file = {
 		".config/YouTube Music/config.json".source = 	config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/home-manager/config.json";
-		".config/niri".source = 						config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/niri";
+		".config/niri".source = 						config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/modulos/niri";
 		".config/fotos".source = 						./modulos/bspwm/fotos;
 		".config/polybar/scripts".source =				./modulos/bspwm/polybar-scripts;
 		".config/rofi".source = 						./modulos/bspwm/rofi;

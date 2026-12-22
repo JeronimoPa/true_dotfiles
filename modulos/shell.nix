@@ -2,16 +2,18 @@
 {
 		programs.zsh.enable = true;
 		programs.zsh.enableCompletion = true;
-		#programs.bash.enable = true;
+		programs.nh = {
+			enable = true;
+			clean.enable = true;
+			clean.extraArgs = "--keep 4";
+			#flake = "/home/jeronimo/.dotfiles"; # sets NH_OS_FLAKE variable for you
+		};
 
-        #programs.bash.shellAliases = {
-        #	"Practicas_BD"="mysql -h giibd.uca.es -u BD2425_u32912011 -p BD_tiendas";
-        #"nxinstall"="sudo nixos-rebuild switch --flake ~/.dotfiles";
-	 	#"hminstall"="home-manager switch --flake ~/.dotfiles";
-	 	#"actualizar"="sudo nix flake update;nxinstall;hminstall";
-	 	#};
-
+  environment.sessionVariables = {
+    NH_FLAKE = "/home/jeronimo/.dotfiles";
+  };
   environment.systemPackages = with pkgs; [
+  	rom
   	(writeShellScriptBin "Descargar_Música" ''
     		param1=$1 #URL
     		param2=$2 #Autor
@@ -28,10 +30,10 @@
   '')
 
   	(writeShellScriptBin "nxinstall" ''
-		sudo nixos-rebuild switch --flake ~/.dotfiles
-  '')
+		sudo -v && sudo nixos-rebuild switch --flake ~/.dotfiles --log-format internal-json -v |& rom
+		  '')
   	(writeShellScriptBin "hminstall" ''
-		home-manager switch --flake ~/.dotfiles
+		home-manager switch --flake ~/.dotfiles --log-format internal-json -v |& rom
   '')
 ];
 }

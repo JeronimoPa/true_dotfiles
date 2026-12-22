@@ -51,6 +51,7 @@
 
 
 	environment.systemPackages = with pkgs; [
+		guvcview
 		logseq
 
 		pulseaudio
@@ -189,45 +190,23 @@
 					install_url = "https://addons.mozilla.org/firefox/downloads/latest/bitwarden-password-manager/latest.xpi";
 				};
 			};
-		};
+			Preferences = {
+# Distribución exacta de barras, espacios, botones y extensiones fijadas
+				"browser.uiCustomization.state" = {
+					Value = ''{"placements":{"widget-overflow-fixed-list":[],"unified-extensions-area":["_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action"],"nav-bar":["sidebar-button","back-button","forward-button","stop-reload-button","customizableui-special-spring1","vertical-spacer","urlbar-container","customizableui-special-spring2","downloads-button","fxa-toolbar-menu-button","reset-pbm-toolbar-button","unified-extensions-button","firefox-view-button","alltabs-button","ublock0_raymondhill_net-browser-action","jid1-mnnxcxisbpnsxq_jetpack-browser-action","_d7742d87-e61d-4b78-b8a1-b469842139fa_-browser-action","smartwindow-group-tabs-button","ai-window-toggle"],"toolbar-menubar":["menubar-items"],"TabsToolbar":[],"vertical-tabs":["tabbrowser-tabs"],"PersonalToolbar":["personal-bookmarks"]},"seen":["reset-pbm-toolbar-button","developer-button","screenshot-button","_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action","ublock0_raymondhill_net-browser-action","jid1-mnnxcxisbpnsxq_jetpack-browser-action","_d7742d87-e61d-4b78-b8a1-b469842139fa_-browser-action","smartwindow-group-tabs-button","ai-window-toggle"],"dirtyAreaCache":["nav-bar","vertical-tabs","PersonalToolbar","TabsToolbar","toolbar-menubar","unified-extensions-area"],"currentVersion":28,"newElementCount":3}'';
+					Status = "default";
+				};
 
-		preferencesStatus = "locked";
-		preferences = {
-# Interfaz
-			"browser.tabs.inTitlebar" = 0;
-			"browser.theme.toolbar-theme" = 0;
-			"sidebar.revamp" = true;
-			"sidebar.verticalTabs" = true;
-			"sidebar.visibility" = "expand-on-hover";
-			"accessibility.typeaheadfind.flashBar" = 0;
-
-# IA / ML desactivado
-			"browser.ai.control.default" = "blocked";
-			"browser.ai.control.linkPreviewKeyPoints" = "blocked";
-			"browser.ai.control.pdfjsAltText" = "blocked";
-			"browser.ai.control.sidebarChatbot" = "blocked";
-			"browser.ai.control.smartTabGroups" = "blocked";
-			"browser.ai.control.smartWindow" = "blocked";
-			"browser.ai.control.translations" = "available";
-			"browser.ml.chat.enabled" = false;
-			"browser.ml.chat.page" = false;
-			"browser.ml.linkPreview.enabled" = false;
-			"browser.tabs.groups.smart.enabled" = false;
-			"browser.tabs.groups.smart.userEnabled" = false;
-			"browser.smartwindow.memories.generateFromConversation" = false;
-			"browser.smartwindow.memories.generateFromHistory" = false;
-			"extensions.ml.enabled" = false;
-			"pdfjs.enableAltText" = false;
-
-# Privacidad
-			"network.dns.disablePrefetch" = true;
-			"network.prefetch-next" = false;
-			"network.http.speculative-parallel-limit" = 0;
-			"privacy.clearOnShutdown_v2.formdata" = true;
-			"signon.rememberSignons" = false; # usas gestor externo (Bitwarden)
-
-# Varios
-				"extensions.pictureinpicture.enable_picture_in_picture_overrides" = true;
+# Activar las pestañas verticales para que coincidan con tu layout
+				"sidebar.revamp" = {
+					Value = true;
+					Status = "default";
+				};
+				"sidebar.verticalTabs" = {
+					Value = true;
+					Status = "default";
+				};
+			};
 		};
 	};
 	services.printing.enable = true;

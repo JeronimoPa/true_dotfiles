@@ -1,5 +1,9 @@
 { pkgs,lib,pkgs-unstable,... }:
 {
+
+	home.packages = with pkgs; [
+		neovim-qt
+	];
 	programs.neovim = 
 		let
 		leer = file: builtins.readFile file;

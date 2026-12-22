@@ -7,7 +7,7 @@
 			url = "github:nix-community/home-manager/release-26.11";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
-		nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+		nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 		nvf.url = "github:notashelf/nvf/v0.8";
 		disko={
 			url = "github:nix-community/disko/latest";

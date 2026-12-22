@@ -14,7 +14,6 @@
 		device = "nodev"; 
 		efiInstallAsRemovable = false;
 	};
-	boot.loader.grub.configurationLimit = 2;
 
 #networking.useDHCP = false;
 

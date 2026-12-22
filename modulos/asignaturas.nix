@@ -27,14 +27,12 @@
 
 
 #c y cpp
-			unityhub
 			dotnet-sdk_9
 
 #PNET
 			nodejs
 			postman
 			mongodb-compass
-			android-studio
 
 #ABD y TABD
 			dbeaver-bin
@@ -44,6 +42,7 @@
 			terraform
 			kind
 			kubectl
+			azure-cli
 			];
 			
 	programs.nix-ld.enable = true;
@@ -53,8 +52,6 @@
 			glibc_multi
 			freetype
 			pkgs.pkgsi686Linux.bzip2
-
-	
 	];	
 
 

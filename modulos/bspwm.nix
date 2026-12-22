@@ -25,7 +25,7 @@
 				background	=	"#272727";
 				foreground	=	"#fd7f18";
 				frame_color	=	"#cb231c";
-				fullscreen = 	"delay";
+				fullscreen = 	"show";
 				timeout = 		5;
 			};
 		};

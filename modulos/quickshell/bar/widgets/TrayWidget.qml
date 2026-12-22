@@ -11,13 +11,27 @@ Row {
 
 	spacing: 6
 
+	// de izquierda a derecha; lo que no esté en la lista va al final
+	readonly property var orden: ["nm-applet", "blueman", "youtube-music", "zapzap"]
+
+	function rango(item) {
+		const texto = (item.id + " " + item.title).toLowerCase();
+		const i = orden.findIndex(n => texto.includes(n));
+		return i < 0 ? orden.length : i;
+	}
+
 	Repeater {
-		model: SystemTray.items.values.slice(0,6)
+		model: ScriptModel {
+			values: [...SystemTray.items.values]
+				.sort((a, b) => root.rango(a) - root.rango(b))
+				.slice(0, 6)
+		}
 
 		Rectangle {
 			id: box
 			required property SystemTrayItem modelData
 
+			Component.onCompleted: console.log("tray:", modelData.id, "|", modelData.title)
 			implicitWidth: 24
 			implicitHeight: 20
 			radius: 4
